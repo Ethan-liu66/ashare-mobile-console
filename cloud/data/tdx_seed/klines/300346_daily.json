@@ -3,19 +3,8 @@
   "source": "tdx-seed+eastmoney-cloud-close",
   "code": "300346",
   "period": "daily",
-  "generatedAt": "2026-12-08T04:43:17+08:00",
+  "generatedAt": "2026-12-09T03:28:53+08:00",
   "klines": [
-    {
-      "date": "20241014",
-      "open": 30.290001,
-      "high": 31.870001,
-      "low": 29.549999,
-      "close": 31.809999,
-      "volume": 440402.32,
-      "amount": 1659474432.0,
-      "pctChange": 0.0,
-      "turnoverRate": 0.0
-    },
     {
       "date": "20241015",
       "open": 31.620001,
@@ -5809,6 +5798,18 @@
       "amount": 1746336914.72,
       "pctChange": -5.632,
       "turnoverRate": 5.8,
+      "source": "eastmoney-cloud-close"
+    },
+    {
+      "date": "20261208",
+      "open": 44.57,
+      "high": 46.82,
+      "low": 44.13,
+      "close": 46.31,
+      "volume": 325161,
+      "amount": 1482863761.45,
+      "pctChange": 3.904,
+      "turnoverRate": 4.91,
       "source": "eastmoney-cloud-close"
     }
   ]
