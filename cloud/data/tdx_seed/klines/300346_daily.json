@@ -1,21 +1,10 @@
 {
   "schemaVersion": 1,
-  "source": "tdx-seed+eastmoney-cloud-close",
+  "source": "tdx-seed+tencent-cloud-close",
   "code": "300346",
   "period": "daily",
-  "generatedAt": "2026-12-15T11:31:48+08:00",
+  "generatedAt": "2026-12-16T10:54:56+08:00",
   "klines": [
-    {
-      "date": "20241021",
-      "open": 35.290001,
-      "high": 37.790001,
-      "low": 34.610001,
-      "close": 34.77,
-      "volume": 917408.48,
-      "amount": 4019384064.0,
-      "pctChange": 0.0,
-      "turnoverRate": 0.0
-    },
     {
       "date": "20241022",
       "open": 34.07,
@@ -5815,6 +5804,18 @@
       "pctChange": -1.8968,
       "turnoverRate": 1.72,
       "source": "eastmoney-cloud-close"
+    },
+    {
+      "date": "20261216",
+      "open": 44.55,
+      "high": 45.27,
+      "low": 44.35,
+      "close": 44.89,
+      "volume": 93746.0,
+      "amount": 419509659.0,
+      "pctChange": 0.9218,
+      "turnoverRate": 1.42,
+      "source": "tencent-cloud-close"
     }
   ]
 }
