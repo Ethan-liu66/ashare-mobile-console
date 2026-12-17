@@ -3,19 +3,8 @@
   "source": "tdx-seed+tencent-cloud-close",
   "code": "000938",
   "period": "daily",
-  "generatedAt": "2026-12-17T01:55:41+08:00",
+  "generatedAt": "2026-12-17T22:17:09+08:00",
   "klines": [
-    {
-      "date": "20241022",
-      "open": 24.52,
-      "high": 24.809999,
-      "low": 24.17,
-      "close": 24.540001,
-      "volume": 855445.68,
-      "amount": 2105245824.0,
-      "pctChange": 0.0,
-      "turnoverRate": 0.0
-    },
     {
       "date": "20241023",
       "open": 24.58,
@@ -5815,6 +5804,18 @@
       "amount": 1619365888.0,
       "pctChange": 0.2436,
       "turnoverRate": 2.28,
+      "source": "tencent-cloud-close"
+    },
+    {
+      "date": "20261217",
+      "open": 24.83,
+      "high": 25.19,
+      "low": 24.65,
+      "close": 24.68,
+      "volume": 628034.0,
+      "amount": 1560778632.0,
+      "pctChange": -0.0405,
+      "turnoverRate": 2.2,
       "source": "tencent-cloud-close"
     }
   ]
